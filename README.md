@@ -71,4 +71,4 @@ I study how microscopic neural interactions give rise to observable population d
 
 ---
 
-<sub>*Understanding neural dynamics requires not only identifying patterns, but also establishing which mechanisms can — and cannot — be inferred from them.*</sub>
+<sub>*Understanding neural dynamics requires not only identifying patterns, but also establishing which mechanisms can, and cannot, be inferred from them.*</sub>
