@@ -39,9 +39,8 @@ I study how microscopic neural interactions give rise to observable population d
 
 ## Research Training & Programs
 
-<!-- Para o CSHA, troque pelo nome do curso, ex.: "Cold Spring Harbor Asia — <nome do curso>, 2026" -->
 - **Summer Workshop on the Dynamic Brain (SWDB)** — Allen Institute, 2026
-- **Cold Spring Harbor Asia (CSHA)** — 2026
+- **Cold Spring Harbor Asia (CSHA) Summer Course of Computational and Cognitive Neuroscience** — 2026
 - **Latin American School on Computational Neuroscience (LASCON)** — 2026
 - **Neuromatch Academy — NeuroAI**, 2025
 - **Neuromatch Academy — Computational Neuroscience**, Impact Scholar, 2024
